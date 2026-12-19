@@ -1,5 +1,5 @@
 ### Hey, welcome! ☕ 𓆗
 I write articles at [DevTo](https://dev.to/kamalaincode);
 
-- 🗣️ I'm mostly active within the **He4rt Developers** and **STEM Girls**
+- 🗣️ I'm mostly active within the **He4rt Developers** 
 - 💬 `ping` me about **Programming**, **Backend**, **PHP**, **MySQL**, **Ruby**
